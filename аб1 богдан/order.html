@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Замовлення - KFC Ужгород</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Оформлення замовлення</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="order.html">Замовлення</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Заповніть форму для замовлення</h2>
+        <form action="/submit_order.php" method="POST">
+            <label for="fname">Ім'я:</label><br>
+            <input type="text" id="fname" name="fname" required><br><br>
+
+            <label for="phone">Номер телефону:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="address">Адреса доставки:</label><br>
+            <input type="text" id="address" name="address" required><br><br>
+
+            <label for="menu-item">Виберіть страву:</label><br>
+            <select id="menu-item" name="menu-item">
+                <option value="burger">Бургер з куркою</option>
+                <option value="nuggets">Нагетси (6 шт.)</option>
+                <option value="chicken">Курка 2 шматки</option>
+                <option value="dessert">Торт "Карамель"</option>
+            </select><br><br>
+
+            <label for="quantity">Кількість:</label><br>
+            <input type="number" id="quantity" name="quantity" min="1" required><br><br>
+
+            <label for="delivery-date">Дата доставки:</label><br>
+            <input type="date" id="delivery-date" name="delivery-date"><br><br>
+
+            <label for="color">Вибір кольору упаковки:</label><br>
+            <input type="color" id="color" name="color"><br><br>
+
+            <label for="newsletter">Підписатися на розсилку:</label>
+            <input type="checkbox" id="newsletter" name="newsletter"><br><br>
+
+            <button type="submit">Замовити</button>
+            <button type="reset">Очистити</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 KFC Ужгород | Телефон: 123-456-789</p>
+    </footer>
+</body>
+</html>
